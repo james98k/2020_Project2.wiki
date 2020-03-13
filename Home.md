@@ -1,4 +1,4 @@
-# 소개 Python Web Crawling 오픈소스에 대한 소개
+## 소개: AutoCrawler 오픈소스에 대한 소개
 
 이 오픈소스는 YoongiKim 님께서 올리신 파이썬 웹크롤링 AutoCrawler 입니다.
 
